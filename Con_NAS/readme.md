@@ -1,8 +1,6 @@
-The source code of the below paper:
+**Minxiao Zhong, Qing Li, Yanan Sun\***, “Conditional Neural Architecture Search Tailored for Reactor 3D Power Distribution Prediction,” *International Joint Conference on Neural Networks 2026 (IJCNN 2026)*, June 21–26, 2026, Maastricht, The Netherlands.
 
-Minxiao Zhong , Qing Li, Yanan Sun*, “Conditional Neural Architecture Search Tailored for Reactor 3D Power Distribution Prediction,” International Joint Conference on Neural Networks 2026 (IJCNN2026), June 21-26, 2026, Maastricht, The Netherlands.
-
-This paper was nominated as best paper for selection.
+> 🏆 该论文获 **最佳论文提名（Best Paper Nomination）**。
 
 
 ```bibtex
@@ -14,3 +12,4 @@ This paper was nominated as best paper for selection.
   month     = jun,
   address   = {Maastricht, The Netherlands}
 }
+```
