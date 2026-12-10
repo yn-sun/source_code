@@ -1,10 +1,7 @@
-### A Lightweight Architecture for Predicting Neutronic Parameters via Neural Architecture Search
+## The source of the below paper:
 
-**作者：** Minxiao Zhong, Jingrong Xie, Qing Li, Yanan Sun（通讯作者）
+**Minxiao Zhong, Jingrong Xie, Qing Li, Yanan Sun\***, “A lightweight architecture for predicting neutronic parameters via neural architecture search,” *International Joint Conference on Neural Networks 2025 (IJCNN2025)*, June 30-July 5, 2025, Rome, Italy. 
 
-**会议：** International Joint Conference on Neural Networks (IJCNN 2025)
-
-**时间/地点：** June 30 – July 5, 2025, Rome, Italy
 
 ```bibtex
 @inproceedings{zhong2025lightweight,
